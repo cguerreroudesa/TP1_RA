@@ -1,0 +1,4 @@
+nav_node:
+  ros__parameters:
+    imu_topic: "/imu"
+    publish_rate: 50.0
